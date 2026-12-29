@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "magicreply/reviews",
+	"version": "1.2.2",
+	"title": "MagicReply Reviews",
+	"category": "widgets",
+	"icon": "star-filled",
+	"description": "Your Google reviews from a MagicReply widget.",
+	"keywords": [ "reviews", "google reviews", "testimonials" ],
+	"textdomain": "magicreply-reviews",
+	"attributes": {
+		"widgetId": {
+			"type": "string",
+			"default": ""
+		},
+		"height": {
+			"type": "string",
+			"default": "auto"
+		},
+		"theme": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./js/block.js"
+}
